@@ -5,7 +5,7 @@
 
 const CACHE_NAME = 'megh-sj-ultimate-calc-v1';
 const ASSETS_TO_CACHE = [
-  './megh-sj-ultimate-calc.html',
+  './index.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'

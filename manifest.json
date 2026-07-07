@@ -2,7 +2,7 @@
   "name": "MEGH SJ - Ultimate Calculator",
   "short_name": "MEGH SJ",
   "description": "An ultra-premium all-in-one calculator with Standard, Scientific, and Age Calculator modes.",
-  "start_url": "./megh-sj-ultimate-calc.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#121826",
   "theme_color": "#C9A227",
