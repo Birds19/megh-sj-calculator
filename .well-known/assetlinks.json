@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.meghsj.calculator",
+        "sha256_cert_fingerprints": ["76:7F:D5:1F:A3:EE:F0:2D:E9:D2:F3:3E:2D:DA:8A:0B:D2:6C:AA:8C:F7:9B:43:42:DE:97:4C:F3:C0:DD:46:08"]
+      }
+    }]
